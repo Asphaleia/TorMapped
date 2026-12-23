@@ -1,0 +1,24 @@
+# Build outputs
+poc/poc64.exe
+poc/poc32.exe
+poc/rundir/
+poc/.tmp/
+poc/tor64.exe
+poc/tor32.exe
+tor.exe
+poc/build/
+poc/*.o
+poc/*.obj
+*.o
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.dll
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp

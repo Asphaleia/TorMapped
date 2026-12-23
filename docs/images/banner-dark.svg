@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="TorMapped: in-memory Tor on Windows">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a371f7"/>
+      <stop offset="1" stop-color="#58a6ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#a371f7" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#a371f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="440" rx="24" fill="#0d1117"/>
+  <rect width="1280" height="440" rx="24" fill="url(#glow)"/>
+
+  <g fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.55">
+    <circle cx="1030" cy="220" r="150"/>
+    <circle cx="1030" cy="220" r="118"/>
+    <circle cx="1030" cy="220" r="86"/>
+    <circle cx="1030" cy="220" r="54"/>
+  </g>
+  <circle cx="1030" cy="220" r="16" fill="url(#accent)"/>
+
+  <text x="76" y="206" font-family="Consolas, 'Cascadia Mono', 'JetBrains Mono', monospace" font-size="104" font-weight="700" letter-spacing="-3" fill="#ffffff">TorMapped</text>
+  <text x="80" y="262" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" fill="#b1bac4">In-memory Tor on Windows</text>
+
+  <rect x="80" y="300" width="236" height="52" rx="26" fill="#161b22" stroke="#30363d"/>
+  <text x="104" y="334" font-family="Consolas, 'Cascadia Mono', monospace" font-size="22" fill="#c9d1d9"><tspan fill="#58a6ff">$</tspan> sh build.sh</text>
+</svg>

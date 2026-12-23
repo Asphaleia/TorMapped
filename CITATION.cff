@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "TorMapped"
+version: 0.1.0
+date-released: 2026-12-22
+authors:
+  - name: "Asphaleia"
+    website: "https://asphaleia.org"
+license: MIT
+license-url: "https://opensource.org/license/mit"
+repository-code: "https://github.com/Asphaleia/TorMapped"
+abstract: >-
+  A proof of concept that runs `tor.exe` inside another Windows process
+  (x64 and x86 builds) from bytes embedded in the host executable with C23
+  #embed. The embedded image is mapped manually, with no tor.exe process, no
+  tor.exe file created at run time and no tor.exe in the loaded-module list.
+keywords:
+  - Tor
+  - in-memory execution
+  - manual PE mapping
+  - PE loader
+  - manual mapping
+  - fileless
+  - Windows
+  - x64
+  - x86
+  - C23
+  - embed
+  - proof of concept
